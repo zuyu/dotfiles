@@ -36,6 +36,7 @@
   * [vim-scala](https://github.com/derekwyatt/vim-scala)
 
 ## [Tabby](https://tabby.sh)
+## [Herdr](https://herdr.dev/download)
 
 ## [iTerm2](http://iterm2.com)
 ### [colorscheme](http://iterm2colorschemes.com)
